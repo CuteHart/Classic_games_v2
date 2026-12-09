@@ -1,0 +1,200 @@
+body {
+    margin: auto;
+    padding: 50px;
+    color: #000;
+    font-family: "Open Sans", sans-serif;
+}
+
+
+/* ---- Set up site grid ---- */
+
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: 
+        "banner"
+        "nav"
+        "main"
+        "footer";
+        grid-gap: 4px;
+    
+}
+
+/* ---- End of grid setup ---- */
+
+
+/* -000- Area styling -000- */
+
+.box {
+    padding: 20px;
+    /* border-radius: 10px; */
+    background-color: #E7D8D7;/*pale pink*/
+}
+
+/* Area colouring... */
+
+/* logo, banner and footer background are the same */
+.logo, .banner, .footer {
+    background-color: #B0733E;  /* tan */
+}
+
+/* Set font on dark areas to white */
+.logo, .banner, .side, .footer {
+    color: #fff;
+}
+
+/* Area specifics */
+
+.logo {
+    padding: 0;
+    float: left;
+    
+}
+
+.banner {
+    grid-area: banner;
+}
+
+.nav {
+    grid-area: nav;
+    background-color: #E7D8D7;  /* pale pink */
+    font-size: 175%;
+    text-align: center;
+}
+
+.main {
+    grid-area: main;
+    background-color: #F1E8D2;  /* very pale beige */
+    border: solid 1px #CCC;
+}
+
+/* Image */
+.game-image {
+    max-width: 100%;
+    height: auto;
+    margin: 1rem 0;
+    text-align: center;
+}
+
+/* Stacks the paragraph and the image row vertically */
+.info-box {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Space between the paragraph and the images */
+  padding: 20px;
+  background-color: #45668a;
+  color:#fff;
+  border-radius: 8px;
+}
+
+.info-box p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Places the three images side-by-side horizontally */
+.image-row {
+  display: flex;
+  flex-direction: row; /* Default, included for clarity */
+  justify-content: space-between;
+  gap: 12px; /* Space between each image */
+}
+
+/* Ensures the three images share the width equally */
+.card{
+    flex: 1; /* Each card takes equal space */
+    background-color: #fff; /* Optional: gives a background to the card */
+    padding: 20px; /* Optional: adds padding inside the card */
+    border-radius: 8px; 
+    color: #000; /* Optional: sets text color inside the card */
+}
+
+.card img {
+    max-width: 200px; /* Ensures the image doesn't overflow the card */
+    height: auto; /* Maintains aspect ratio */
+    float: left; /* Aligns the image to the left */
+    padding-right: 20px; /* Adds space between the image and the text */
+}
+
+.narrow {
+    max-width: 600px;
+    margin: auto;
+}
+
+.footer {
+    grid-area: footer;
+    text-align: right;
+}
+
+/* -000- End of area styling -000- */
+
+h1, h2, h3, h4 {
+    font-family: 'Ubuntu', sans-serif;
+}
+
+h1 {
+    font-family: "Bree Serif", serif;
+    font-size: 4rem;
+}
+
+/* Navigation Links */
+.nav a {font-weight: bold;}
+.nav a:link, .nav a:visited {color: #5F8CA6;} /*mid blue */
+.nav a:hover {color: #604830; text-decoration: none;} /* chocolate brown */
+
+
+/* links in page */
+a {font-weight: bold;}
+a:link{color: #1f4958;} /*dark blue */
+a:visited{color: #558fa8;} /* light blue */
+a:hover{color: #7b743f;}    /* brownish*/
+
+/* links in side bar */
+.side a:link{color: #ffeedd;}    /* pale pink */
+.side a:visited{color: #ccccff;} /* light blue */
+.side a:hover{color: #eeeeee;}   /* silver */
+
+/* Contact Form Styling */
+.contact {
+    width: 100%;
+}
+
+
+.img-circle {
+    border-radius: 50%;
+    max-width: 85%;
+    height: auto;
+    box-shadow: 0 6px 20px 0 rgba(0, 0, 0, 0.8);     
+}
+
+.center_image {
+    text-align: center;
+}
+
+/* Sub Heading Formatting */
+.sub_heading {
+    font-family: 'Ubuntu', sans-serif;
+    color: #593849; /* purple */
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
